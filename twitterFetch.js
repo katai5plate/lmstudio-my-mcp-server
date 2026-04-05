@@ -16,7 +16,7 @@ const def = {
 
 const run = async (args) => {
   if (!args.url) {
-    throw new Error("URLが指定されていません。");
+    throw new Error("error: URL not specified");
   }
   const [, rest] = args.url.split(".com/");
   try {

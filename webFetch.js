@@ -15,7 +15,7 @@ const def = {
 
 const run = async (args) => {
   if (!args.url) {
-    throw new Error("URLが指定されていません。");
+    throw new Error("error: URL not specified");
   }
   const targetUrl = args.url.startsWith("https://r.jina.ai/")
     ? args.url
